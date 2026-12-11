@@ -81,11 +81,6 @@ Run npm install.
 Run npx expo start.
 
 
-
-Press a to launch the application on an Android emulator.
-
-
-
 Database
 
 
